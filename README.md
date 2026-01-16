@@ -1,4 +1,4 @@
-# VSCode IDE Translate Plugin
+# VSCode JustTranslate Plugin
 
 🔤 一个强大的VSCode和Cursor IDE翻译插件，支持悬浮翻译、多引擎支持、历史记录和缓存功能。
 
@@ -24,8 +24,8 @@
 
 ```bash
 # 克隆项目
-git clone https://github.com/yangyaohui/vscode-ide-translate-plugin.git
-cd vscode-ide-translate-plugin
+git clone https://github.com/yangyaohui/justtranslate.git
+cd justtranslate
 
 # 安装依赖
 npm install
@@ -68,35 +68,35 @@ npm run package
 
 ## ⚙️ 配置选项
 
-在 VSCode 设置中搜索 `ide-translate`:
+在 VSCode 设置中搜索 `justtranslate`:
 
 | 设置项 | 描述 | 默认值 |
 |--------|------|--------|
-| `ide-translate.defaultEngine` | 默认翻译引擎 | `google` |
-| `ide-translate.defaultSourceLanguage` | 默认源语言 | `auto` (自动检测) |
-| `ide-translate.defaultTargetLanguage` | 默认目标语言 | `zh-cn` |
-| `ide-translate.autoDetectLanguage` | 自动检测语言 | `true` |
-| `ide-translate.enableCache` | 启用翻译缓存 | `true` |
-| `ide-translate.cacheExpiration` | 缓存过期时间(天) | `7` |
-| `ide-translate.showConfidence` | 显示翻译置信度 | `false` |
-| `ide-translate.maxHistoryItems` | 最大历史记录数 | `100` |
-| `ide-translate.openaiApiKey` | OpenAI API Key | 空 |
+| `justtranslate.defaultEngine` | 默认翻译引擎 | `google` |
+| `justtranslate.defaultSourceLanguage` | 默认源语言 | `auto` (自动检测) |
+| `justtranslate.defaultTargetLanguage` | 默认目标语言 | `zh-cn` |
+| `justtranslate.autoDetectLanguage` | 自动检测语言 | `true` |
+| `justtranslate.enableCache` | 启用翻译缓存 | `true` |
+| `justtranslate.cacheExpiration` | 缓存过期时间(天) | `7` |
+| `justtranslate.showConfidence` | 显示翻译置信度 | `false` |
+| `justtranslate.maxHistoryItems` | 最大历史记录数 | `100` |
+| `justtranslate.openaiApiKey` | OpenAI API Key | 空 |
 
 ### 设置示例
 
 ```json
 {
-  "ide-translate.defaultEngine": "google",
-  "ide-translate.defaultTargetLanguage": "zh-cn",
-  "ide-translate.autoDetectLanguage": true,
-  "ide-translate.enableCache": true
+  "justtranslate.defaultEngine": "google",
+  "justtranslate.defaultTargetLanguage": "zh-cn",
+  "justtranslate.autoDetectLanguage": true,
+  "justtranslate.enableCache": true
 }
 ```
 
 ## 🏗️ 项目结构
 
 ```
-vscode-ide-translate-plugin/
+justtranslate/
 ├── src/
 │   ├── extension.ts           # 插件入口
 │   ├── commands/
@@ -170,7 +170,7 @@ MIT License - 详见 LICENSE 文件
 
 ## 📧 联系
 
-- GitHub Issues: [报告问题](https://github.com/yangyaohui/vscode-ide-translate-plugin/issues)
+- GitHub Issues: [报告问题](https://github.com/yangyaohui/justtranslate/issues)
 - Email: support@example.com
 
 ---

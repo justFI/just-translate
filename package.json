@@ -1,6 +1,6 @@
 {
-  "name": "vscode-ide-translate-plugin",
-  "displayName": "IDE Translate",
+  "name": "justtranslate",
+  "displayName": "JustTranslate",
   "description": "A powerful translation plugin for VSCode and Cursor IDE with hover translation, history, and multi-engine support",
   "version": "1.0.0",
   "publisher": "yangyaohui",
@@ -64,9 +64,9 @@
     },
     "keybindings": [],
     "configuration": {
-      "title": "IDE Translate",
+      "title": "JustTranslate",
       "properties": {
-        "ide-translate.defaultEngine": {
+        "justtranslate.defaultEngine": {
           "type": "string",
           "enum": [
             "google",
@@ -77,47 +77,47 @@
           "default": "google",
           "description": "Default translation engine to use"
         },
-        "ide-translate.defaultSourceLanguage": {
+        "justtranslate.defaultSourceLanguage": {
           "type": "string",
           "default": "auto",
           "description": "Default source language (use 'auto' for auto-detection)"
         },
-        "ide-translate.defaultTargetLanguage": {
+        "justtranslate.defaultTargetLanguage": {
           "type": "string",
           "default": "zh-CN",
           "description": "Default target language"
         },
-        "ide-translate.autoDetectLanguage": {
+        "justtranslate.autoDetectLanguage": {
           "type": "boolean",
           "default": true,
           "description": "Automatically detect source language"
         },
-        "ide-translate.enableCache": {
+        "justtranslate.enableCache": {
           "type": "boolean",
           "default": true,
           "description": "Enable translation caching for faster responses"
         },
-        "ide-translate.cacheExpiration": {
+        "justtranslate.cacheExpiration": {
           "type": "number",
           "default": 7,
           "description": "Cache expiration time in days"
         },
-        "ide-translate.showConfidence": {
+        "justtranslate.showConfidence": {
           "type": "boolean",
           "default": false,
           "description": "Show translation confidence scores"
         },
-        "ide-translate.maxHistoryItems": {
+        "justtranslate.maxHistoryItems": {
           "type": "number",
           "default": 100,
           "description": "Maximum number of translation history items to store"
         },
-        "ide-translate.openaiApiKey": {
+        "justtranslate.openaiApiKey": {
           "type": "string",
           "default": "",
           "description": "OpenAI API key for GPT translation (optional)"
         },
-        "ide-translate.deeplApiKey": {
+        "justtranslate.deeplApiKey": {
           "type": "string",
           "default": "",
           "description": "DeepL API key for translation (optional)"
@@ -182,12 +182,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/yangyaohui/vscode-ide-translate-plugin"
+    "url": "https://github.com/yangyaohui/justtranslate"
   },
   "bugs": {
-    "url": "https://github.com/yangyaohui/vscode-ide-translate-plugin/issues"
+    "url": "https://github.com/yangyaohui/justtranslate/issues"
   },
-  "homepage": "https://github.com/yangyaohui/vscode-ide-translate-plugin",
+  "homepage": "https://github.com/yangyaohui/justtranslate",
   "keywords": [
     "translation",
     "translate",
