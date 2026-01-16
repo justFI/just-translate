@@ -1,0 +1,200 @@
+{
+  "name": "vscode-ide-translate-plugin",
+  "displayName": "IDE Translate",
+  "description": "A powerful translation plugin for VSCode and Cursor IDE with hover translation, history, and multi-engine support",
+  "version": "1.0.0",
+  "publisher": "yangyaohui",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Programming Languages"
+  ],
+  "activationEvents": [
+    "onLanguage:javascript",
+    "onLanguage:typescript",
+    "onLanguage:markdown",
+    "onCommand:extension.translateDocument"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "extension.translateDocument",
+        "title": "Translate Entire Document",
+        "category": "Translate"
+      },
+      {
+        "command": "extension.translateFromHover",
+        "title": "Translate This Text",
+        "category": "Translate"
+      },
+      {
+        "command": "extension.translateClearHistory",
+        "title": "Clear Translation History",
+        "category": "Translate"
+      },
+      {
+        "command": "extension.translateExportHistory",
+        "title": "Export Translation History",
+        "category": "Translate"
+      },
+      {
+        "command": "extension.setTargetLanguage",
+        "title": "Set Target Language",
+        "category": "Translate"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "extension.translateDocument",
+          "group": "navigation"
+        }
+      ],
+      "commandPalette": [
+        {
+          "command": "extension.translateDocument"
+        },
+        {
+          "command": "extension.translateFromHover"
+        }
+      ]
+    },
+    "keybindings": [],
+    "configuration": {
+      "title": "IDE Translate",
+      "properties": {
+        "ide-translate.defaultEngine": {
+          "type": "string",
+          "enum": [
+            "google",
+            "simplytranslate",
+            "openai",
+            "deepl"
+          ],
+          "default": "google",
+          "description": "Default translation engine to use"
+        },
+        "ide-translate.defaultSourceLanguage": {
+          "type": "string",
+          "default": "auto",
+          "description": "Default source language (use 'auto' for auto-detection)"
+        },
+        "ide-translate.defaultTargetLanguage": {
+          "type": "string",
+          "default": "zh-CN",
+          "description": "Default target language"
+        },
+        "ide-translate.autoDetectLanguage": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically detect source language"
+        },
+        "ide-translate.enableCache": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable translation caching for faster responses"
+        },
+        "ide-translate.cacheExpiration": {
+          "type": "number",
+          "default": 7,
+          "description": "Cache expiration time in days"
+        },
+        "ide-translate.showConfidence": {
+          "type": "boolean",
+          "default": false,
+          "description": "Show translation confidence scores"
+        },
+        "ide-translate.maxHistoryItems": {
+          "type": "number",
+          "default": 100,
+          "description": "Maximum number of translation history items to store"
+        },
+        "ide-translate.openaiApiKey": {
+          "type": "string",
+          "default": "",
+          "description": "OpenAI API key for GPT translation (optional)"
+        },
+        "ide-translate.deeplApiKey": {
+          "type": "string",
+          "default": "",
+          "description": "DeepL API key for translation (optional)"
+        }
+      }
+    },
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "translate-container",
+          "title": "Translation",
+          "icon": "media/translation-icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "translate-container": [
+        {
+          "type": "webview",
+          "id": "translate.history",
+          "name": "History"
+        }
+      ]
+    },
+    "icons": {
+      "translation-icon": {
+        "description": "Translation icon",
+        "default": {
+          "fontPath": "media/translation-icon.woff",
+          "fontCharacter": "\\e900"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "test": "node ./out/test/runTest.js",
+    "lint": "eslint src --ext .ts",
+    "lint:fix": "eslint src --ext .ts --fix",
+    "format": "prettier --write src/**/*.ts",
+    "package": "vsce package",
+    "publish": "vsce publish"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0",
+    "eslint": "^8.55.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-prettier": "^5.0.1",
+    "glob": "^10.3.10",
+    "prettier": "^3.1.0",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "google-translate-api-x": "^10.7.2",
+    "lru-cache": "^8.0.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yangyaohui/vscode-ide-translate-plugin"
+  },
+  "bugs": {
+    "url": "https://github.com/yangyaohui/vscode-ide-translate-plugin/issues"
+  },
+  "homepage": "https://github.com/yangyaohui/vscode-ide-translate-plugin",
+  "keywords": [
+    "translation",
+    "translate",
+    "i18n",
+    "internationalization",
+    "localization",
+    "multilingual"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,33 @@
+# Dependency directories
+node_modules/
+
+# Build output
+out/
+dist/
+
+# VSCode
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test coverage
+coverage/
+
+# VSCode extension
+*.vsix
+
+# Environment files
+.env
+.env.local
+
+# Cache
+.cache/
+*.tsbuildinfo
