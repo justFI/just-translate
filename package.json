@@ -182,12 +182,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/yangyaohui/justtranslate"
+    "url": "https://github.com/justFI/just-translate"
   },
   "bugs": {
-    "url": "https://github.com/yangyaohui/justtranslate/issues"
+    "url": "https://github.com/justFI/just-translate/issues"
   },
-  "homepage": "https://github.com/yangyaohui/justtranslate",
+  "homepage": "https://github.com/justFI/just-translate",
   "keywords": [
     "translation",
     "translate",
